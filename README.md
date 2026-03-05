@@ -1,5 +1,4 @@
 # Tkinter Calculator Application
-This is a simple <b>GUI Calculator</b> built using Python’s built-in <b>Tkinter</b> library.
 
 The calculator performs basic arithmetic operations including:
 
